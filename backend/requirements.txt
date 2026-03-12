@@ -1,0 +1,28 @@
+# Cloud File Zipper - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Flask Framework
+Flask>=2.3.0
+Flask-SQLAlchemy>=3.0.0
+Flask-CORS>=4.0.0
+
+# Database
+PyMySQL>=1.0.0
+
+# Authentication
+PyJWT>=2.8.0
+
+# AWS S3
+boto3>=1.28.0
+
+# Compression utilities
+bitarray>=2.8.0
+
+# File handling
+Werkzeug>=2.3.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Production server (Windows)
+waitress>=2.1.0
